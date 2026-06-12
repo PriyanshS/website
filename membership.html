@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Membership - ACM NMIMS Indore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600;700&family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="membership">
+  <main class="site-shell">
+    <section class="panel">
+      <div class="section-head"><span class="eyebrow">Membership</span><div class="divider"></div><h1 class="page-title">Join ACM<br><span>NMIMS Indore</span></h1><p class="section-copy">A working application prototype. Run the Node server to persist submissions, or open statically and it falls back to browser storage.</p></div>
+      <div class="grid three">
+        <article class="card"><span class="card-tag">Step 01</span><h2 class="card-title">Register Interest</h2><p class="card-copy">Share your identity, year, branch, and focus area.</p></article>
+        <article class="card"><span class="card-tag">Step 02</span><h2 class="card-title">Choose Wing</h2><p class="card-copy">Select ACM, ACM-W, technical, events, media, PR, research, or open-source teams.</p></article>
+        <article class="card"><span class="card-tag">Step 03</span><h2 class="card-title">Onboard</h2><p class="card-copy">Orientation, groups, contribution board, and event calendar access.</p></article>
+      </div>
+    </section>
+    <section class="panel">
+      <div class="section-head"><span class="eyebrow">Application Form</span><div class="divider"></div><h2 class="section-title">Member<br><span>Intake</span></h2></div>
+      <form data-api-form="/api/membership">
+        <div class="form-grid">
+          <label>Full Name<input name="name" required placeholder="Student name"></label>
+          <label>Email<input name="email" type="email" required placeholder="student@example.com"></label>
+          <label>Year<select name="year" required><option value="">Select year</option><option>I</option><option>II</option><option>III</option><option>IV</option></select></label>
+          <label>Branch<input name="branch" required placeholder="CE / AI&DS / MBA Tech"></label>
+          <label>Preferred Wing<select name="wing" required><option value="">Select wing</option><option>ACM</option><option>ACM-W</option><option>Technical</option><option>Events</option><option>Media</option><option>Research</option></select></label>
+          <label>Interest Area<input name="interest" required placeholder="Web, AI, CP, IoT, Design"></label>
+        </div>
+        <p class="form-help">This is a prototype submission path for the full-stack solution.</p>
+        <button class="btn primary" type="submit">Submit Application</button>
+        <div class="form-status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

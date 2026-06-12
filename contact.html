@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - ACM NMIMS Indore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;600;700&family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="contact">
+  <main class="site-shell">
+    <section class="panel">
+      <div class="section-head"><span class="eyebrow">Connect</span><div class="divider"></div><h1 class="page-title">Contact &<br><span>Collaborate</span></h1><p class="section-copy">Student, partner, sponsor, alumni, and campus communication paths with a working message prototype.</p></div>
+      <div class="grid three">
+        <article class="card"><span class="card-tag">Students</span><h2 class="card-title">Membership Desk</h2><p class="card-copy">members@acmnmims.com</p></article>
+        <article class="card"><span class="card-tag">Partners</span><h2 class="card-title">Sponsorship & Talks</h2><p class="card-copy">partners@acmnmims.com</p></article>
+        <article class="card"><span class="card-tag">Campus</span><h2 class="card-title">NMIMS Indore</h2><p class="card-copy">Super Corridor, Indore, Madhya Pradesh.</p></article>
+      </div>
+    </section>
+    <section class="panel">
+      <div class="section-head"><span class="eyebrow">Message</span><div class="divider"></div><h2 class="section-title">Send<br><span>Query</span></h2></div>
+      <form data-api-form="/api/contact">
+        <div class="form-grid">
+          <label>Name<input name="name" required placeholder="Your name"></label>
+          <label>Email<input name="email" type="email" required placeholder="you@example.com"></label>
+          <label>Category<select name="category" required><option value="">Select category</option><option>Student</option><option>Speaker</option><option>Sponsor</option><option>Alumni</option><option>Faculty</option></select></label>
+          <label>Subject<input name="subject" required placeholder="Short subject"></label>
+        </div>
+        <label style="margin-top:1rem;">Message<textarea name="message" required placeholder="Write your message"></textarea></label>
+        <p class="form-help">Submits to the local Node API when running, otherwise stores a local browser draft.</p>
+        <button class="btn primary" type="submit">Send Message</button>
+        <div class="form-status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

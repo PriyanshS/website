@@ -1,0 +1,25 @@
+{
+  "membership": [
+    {
+      "name": "Alice Smith",
+      "email": "alice@example.com",
+      "year": "II",
+      "branch": "AI&DS",
+      "wing": "ACM-W",
+      "interest": "AI, Web, Design",
+      "id": "membership-1781175877174",
+      "createdAt": "2026-06-11T11:04:37.174Z"
+    }
+  ],
+  "contact": [
+    {
+      "name": "John Doe",
+      "email": "john@example.com",
+      "category": "Sponsor",
+      "subject": "Sponsorship Inquiry",
+      "message": "We would like to sponsor your next hackathon event.",
+      "id": "contact-1781175675990",
+      "createdAt": "2026-06-11T11:01:15.990Z"
+    }
+  ]
+}

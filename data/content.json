@@ -1,0 +1,768 @@
+{
+  "chapter": {
+    "name": "ACM NMIMS Indore Student Chapter",
+    "theme": "ACM application portal inspired multi-page system"
+  },
+  "apiStatus": "Production content database for the Web-Sprint full-stack solution.",
+  "nav": [
+    [
+      "Home",
+      "index.html"
+    ],
+    [
+      "About",
+      "about.html"
+    ],
+    [
+      "Events",
+      "events.html"
+    ],
+    [
+      "Gallery",
+      "gallery.html"
+    ],
+    [
+      "Journey",
+      "journey.html"
+    ],
+    [
+      "Team",
+      "team.html"
+    ],
+    [
+      "Projects",
+      "projects.html"
+    ],
+    [
+      "Resources",
+      "resources.html"
+    ],
+    [
+      "Awards",
+      "achievements.html"
+    ],
+    [
+      "Contact",
+      "contact.html"
+    ],
+    [
+      "Join",
+      "membership.html",
+      "nav-cta"
+    ]
+  ],
+  "modules": [
+    [
+      "01",
+      "About ACM",
+      "Chapter identity, mission, values, ACM and ACM-W context.",
+      "about.html"
+    ],
+    [
+      "02",
+      "Events Archive",
+      "Workshops, hackathons, talks, competitions, filters, and reports.",
+      "events.html"
+    ],
+    [
+      "03",
+      "Gallery",
+      "Event-wise photograph albums documenting chapter initiatives.",
+      "gallery.html"
+    ],
+    [
+      "04",
+      "Journey",
+      "Two-year timeline from founding to Web-Sprint.",
+      "journey.html"
+    ],
+    [
+      "05",
+      "Team",
+      "Core committee, faculty, departments, and social links.",
+      "team.html"
+    ],
+    [
+      "06",
+      "Projects",
+      "Student-built project showcase with stacks and repo links.",
+      "projects.html"
+    ],
+    [
+      "07",
+      "Resources",
+      "Blogs, reports, starter kits, downloads, and learning tracks.",
+      "resources.html"
+    ],
+    [
+      "08",
+      "Awards",
+      "Achievements, recognition, impact stats, and records.",
+      "achievements.html"
+    ],
+    [
+      "09",
+      "Membership",
+      "Member benefits, onboarding steps, and application form.",
+      "membership.html"
+    ],
+    [
+      "10",
+      "Contact",
+      "Student, partner, sponsor, and campus communication channels.",
+      "contact.html"
+    ],
+    [
+      "11",
+      "Admin Prototype",
+      "Full-stack ready admin dashboard for submissions and content.",
+      "admin.html"
+    ]
+  ],
+  "stats": [
+    [
+      "2+",
+      "Years Active"
+    ],
+    [
+      "30+",
+      "Events Hosted"
+    ],
+    [
+      "500+",
+      "Participants"
+    ],
+    [
+      "15+",
+      "Projects"
+    ]
+  ],
+  "events": [
+    [
+      "Launch",
+      "Speaker Session (Chapter Launch)",
+      "January 15, 2025",
+      "STME Campus, Indore",
+      "The official launch of our ACM Student Chapter marked a new beginning in our journey of technological excellence. Faculty members, industry professionals, and students came together to inaugurate the club and outline our vision.",
+      "100+ Attendees",
+      "assets/images/ACM/Speaker Session Jan 2025/20250115_103437.jpg"
+    ],
+    [
+      "Launch",
+      "ACM-W Launch",
+      "September 22, 2025",
+      "STME Campus, Indore",
+      "The ACM Student Chapter will officially launch its ACM-W initiative to promote women in the field of computing. The launch event will include an inaugural talk by a guest speaker and diversity sessions.",
+      "100+ Participants",
+      "assets/images/ACM/ACM-W Launch_SEP 2025/IMG20250922115547.jpg"
+    ],
+    [
+      "Summit",
+      "ACM India Chapter Summit 2025",
+      "December 19-20, 2025",
+      "STME Campus, Indore",
+      "The flagship multi-day event of the year bringing together students, professionals, and alumni for keynotes, panel discussions, and project showcases.",
+      "250+ Participants",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/20251219_113243.jpg"
+    ],
+    [
+      "Fest",
+      "NMIMS TechFest 2026",
+      "March 2026",
+      "STME Campus, Indore",
+      "The ultimate technical festival at NMIMS Indore featuring multi-domain coding contests, robotics wars, tech exhibits, and expert speaker panels.",
+      "500+ Participants",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/tf_event.JPG"
+    ]
+  ],
+  "timeline": [
+    [
+      "Aug 2024",
+      "Chapter Founded & Chartered",
+      "First committee elected, faculty coordinators onboarded, and foundational programming planned."
+    ],
+    [
+      "Jan 2025",
+      "Speaker Session & Launch",
+      "Official chapter launch event with guest speakers and faculty coordinator induction."
+    ],
+    [
+      "Sep 2025",
+      "ACM-W Launch",
+      "Launched the ACM-W division to support and promote women in computing fields."
+    ],
+    [
+      "Dec 2025",
+      "ACM India Chapter Summit",
+      "Indore campus hosted the flagship national summit with tech panels and project showcases."
+    ],
+    [
+      "Mar 2026",
+      "NMIMS TechFest 2026",
+      "Annual technical fest featuring coding sprints, robotics, hackathons, and exhibitions."
+    ],
+    [
+      "Sep 2026",
+      "2026-27 Intake",
+      "New student intake and core committee election for the active academic calendar."
+    ]
+  ],
+  "team": [
+    [
+      "SS",
+      "Dr. Shruti Sharma",
+      "Faculty Coordinator",
+      "https://acmnmims.pythonanywhere.com/media/team_images/DrShrutiSharma.jpeg",
+      "Faculty Coordinators"
+    ],
+    [
+      "VK",
+      "Dr. Vikas Khare",
+      "Faculty Coordinator",
+      "https://acmnmims.pythonanywhere.com/media/team_images/DrVikasKhare.jpeg",
+      "Faculty Coordinators"
+    ],
+    [
+      "AR",
+      "Dr. Ankur Ratmele",
+      "Faculty Coordinator",
+      "https://acmnmims.pythonanywhere.com/media/team_images/DrAnkurRatmele.jpeg",
+      "Faculty Coordinators"
+    ],
+    [
+      "AS",
+      "Dr. Abhay Deep Seth",
+      "Faculty Coordinator",
+      "https://acmnmims.pythonanywhere.com/media/team_images/AbhayDeepSeth.jpeg",
+      "Faculty Coordinators"
+    ],
+    [
+      "HD",
+      "Heyramb Damle",
+      "Chairperson",
+      "https://acmnmims.pythonanywhere.com/media/team_images/HeyrambDamle.jpeg",
+      "Chapter Leadership 2026-27"
+    ],
+    [
+      "SG",
+      "Shelly Goyal",
+      "Vice Chair",
+      "https://acmnmims.pythonanywhere.com/media/team_images/ShellyGoyal.jpeg",
+      "Chapter Leadership 2026-27"
+    ],
+    [
+      "FC",
+      "Faculty Coordinator",
+      "Faculty Advisor",
+      "",
+      "Chapter Leadership 2026-27"
+    ],
+    [
+      "TL",
+      "Technical Lead",
+      "Tech Committee",
+      "",
+      "Chapter Leadership 2026-27"
+    ],
+    [
+      "DL",
+      "Design Lead",
+      "UI/UX & Branding",
+      "",
+      "Chapter Leadership 2026-27"
+    ],
+    [
+      "EL",
+      "Events Lead",
+      "Event Management",
+      "",
+      "Chapter Leadership 2026-27"
+    ],
+    [
+      "CL",
+      "Content Lead",
+      "Documentation",
+      "",
+      "Chapter Leadership 2026-27"
+    ],
+    [
+      "AL",
+      "Alumni Connect",
+      "Alumni Relations",
+      "",
+      "Chapter Leadership 2026-27"
+    ]
+  ],
+  "projects": [],
+  "resources": [
+    [
+      "Blog",
+      "How We Built HackNMIMS",
+      "Organizer notes for logistics, sponsorship, problem statements, and judging flows."
+    ],
+    [
+      "Starter Kit",
+      "First-Year Coding Track",
+      "Roadmap covering Git, Python, web basics, and beginner project ideas."
+    ],
+    [
+      "Archive",
+      "Meeting Minutes",
+      "Official monthly logs, administrative action items, and structural planning records."
+    ],
+    [
+      "Guidelines",
+      "Event Proposal Format",
+      "Template for objectives, budget, target audience, logistics, and post-event reports."
+    ],
+    [
+      "Research",
+      "Student Paper Tracker",
+      "Research ideas, mentors, submission deadlines, and publication status."
+    ],
+    [
+      "Downloads",
+      "Brand & Certificate Pack",
+      "Official chapter logotypes, certificate assets, and publicity templates."
+    ],
+    [
+      "Starter Kit",
+      "Advanced Python Coding Track",
+      "Deep dive roadmaps for building fullstack web services."
+    ],
+    [
+      "Starter Kit",
+      "GitHub Starter Kit",
+      "A guide to getting started with Git and GitHub."
+    ]
+  ],
+  "awards": [
+    [
+      "2+",
+      "Years Active"
+    ],
+    [
+      "30+",
+      "Events Hosted"
+    ],
+    [
+      "500+",
+      "Total Participants"
+    ],
+    [
+      "15+",
+      "Open Source Projects"
+    ],
+    [
+      "2",
+      "Hackathons Organized"
+    ],
+    [
+      "5+",
+      "Research Papers"
+    ],
+    [
+      "10+",
+      "Industry Collaborations"
+    ],
+    [
+      "200+",
+      "ACM Members"
+    ],
+    [
+      "3",
+      "Award Submissions"
+    ]
+  ],
+  "gallery": [
+    [
+      "Speaker Session (Chapter Launch)",
+      "Launch",
+      "20250115_101941",
+      "assets/images/ACM/Speaker Session Jan 2025/20250115_101941.jpg"
+    ],
+    [
+      "Speaker Session (Chapter Launch)",
+      "Launch",
+      "20250115_102018",
+      "assets/images/ACM/Speaker Session Jan 2025/20250115_102018.jpg"
+    ],
+    [
+      "Speaker Session (Chapter Launch)",
+      "Launch",
+      "20250115_102125",
+      "assets/images/ACM/Speaker Session Jan 2025/20250115_102125.jpg"
+    ],
+    [
+      "Speaker Session (Chapter Launch)",
+      "Launch",
+      "20250115_103212",
+      "assets/images/ACM/Speaker Session Jan 2025/20250115_103212.jpg"
+    ],
+    [
+      "Speaker Session (Chapter Launch)",
+      "Launch",
+      "20250115_103437",
+      "assets/images/ACM/Speaker Session Jan 2025/20250115_103437.jpg"
+    ],
+    [
+      "Speaker Session (Chapter Launch)",
+      "Launch",
+      "20250115_103516",
+      "assets/images/ACM/Speaker Session Jan 2025/20250115_103516.jpg"
+    ],
+    [
+      "ACM-W Launch",
+      "ACM-W",
+      "20250922_144605",
+      "assets/images/ACM/ACM-W Launch_SEP 2025/20250922_144605.jpg"
+    ],
+    [
+      "ACM-W Launch",
+      "ACM-W",
+      "20250922_153038",
+      "assets/images/ACM/ACM-W Launch_SEP 2025/20250922_153038.jpg"
+    ],
+    [
+      "ACM-W Launch",
+      "ACM-W",
+      "9c52bc3e-502d-4601-a8eb-63af97ea366e",
+      "assets/images/ACM/ACM-W Launch_SEP 2025/9c52bc3e-502d-4601-a8eb-63af97ea366e.jpg"
+    ],
+    [
+      "ACM-W Launch",
+      "ACM-W",
+      "IMG20250922110717",
+      "assets/images/ACM/ACM-W Launch_SEP 2025/IMG20250922110717.jpg"
+    ],
+    [
+      "ACM-W Launch",
+      "ACM-W",
+      "IMG20250922115547",
+      "assets/images/ACM/ACM-W Launch_SEP 2025/IMG20250922115547.jpg"
+    ],
+    [
+      "ACM-W Launch",
+      "ACM-W",
+      "IMG_5586",
+      "assets/images/ACM/ACM-W Launch_SEP 2025/IMG_5586.jpg"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "20251219_113243",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/20251219_113243.jpg"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "20251219_180714",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/20251219_180714.jpg"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_0623",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_0623.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_0653",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_0653.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_0657",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_0657.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_0658",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_0658.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_0669",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_0669.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_0678",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_0678.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_0689",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_0689.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_0711",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_0711.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_0960",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_0960.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_0963",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_0963.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_1003",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_1003.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_1094",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_1094.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_1176",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_1176.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_1190",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_1190.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_1229",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_1229.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_1317",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_1317.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_1322",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_1322.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_1327",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_1327.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_1481",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_1481.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_1517",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_1517.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_1566",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_1566.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_1697",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_1697.JPG"
+    ],
+    [
+      "ACM India Chapter Summit 2025",
+      "Summit",
+      "DSC_1761",
+      "assets/images/ACM/ACM INDIA CHAPTER SUMMIT-DEC2025/DSC_1761.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "tf_event",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/tf_event.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_4215",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_4215.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_4302",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_4302.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_4369",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_4369.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_4422",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_4422.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_4476",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_4476.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_4704",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_4704.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_4769",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_4769.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_4939",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_4939.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_5223",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_5223.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_5247",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_5247.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_5447",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_5447.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_5454",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_5454.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_5468",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_5468.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_5518",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_5518.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_5568",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_5568.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_5580",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_5580.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_5582",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_5582.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_5746",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_5746.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_5754",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_5754.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_5977",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_5977.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_5983",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_5983.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_5984",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_5984.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_6044",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_6044.JPG"
+    ],
+    [
+      "NMIMS TechFest 2026",
+      "Fest",
+      "DSC_6108",
+      "assets/images/ACM/NMIMS TechFest 2026 MARCH/DSC_6108.JPG"
+    ]
+  ],
+  "reports": [
+    [
+      "Annual",
+      "Chapter Report 2024-25",
+      "Events conducted, member growth, budgets, outcomes, and future goals."
+    ],
+    [
+      "Event",
+      "Post-Event Reports",
+      "Attendance, outcomes, photos, feedback scores, and certificates issued."
+    ],
+    [
+      "Awards",
+      "ACM Award Submissions",
+      "Chapter excellence, best event, and student leadership nomination tracker."
+    ]
+  ]
+}
