@@ -73,17 +73,3 @@ If the backend server is offline (e.g. when hosted as a purely static site on Gi
 *   The frontend automatically detects the absence of the server APIs.
 *   Form submissions and local data modifications are safely redirected to the user's browser **`localStorage`**.
 *   This prevents server-connection errors and ensures that the form logic and interface remain interactive for user evaluation.
-
----
-
-## 🌐 How to Deploy the Website
-
-### Option 1: Static Hosting (Free & Recommended for Demos)
-*   **Platforms:** Vercel, Netlify, or GitHub Pages.
-*   **Deployment:** Simply upload/push the `website/` directory.
-*   **Behavior:** Forms and admin settings will operate inside the client browser's local storage.
-
-### Option 2: Full-Stack Server Hosting (For Production Chapter Use)
-*   **Platforms:** Render, Railway, Fly.io, or VPS (AWS/DigitalOcean).
-*   **Deployment:** Link your repository and start the server using `node server.js`.
-*   **Important Requirement:** Because cloud service containers are ephemeral, you must mount a **Persistent Volume/Disk** pointing to the `/data` folder. This ensures registrations and content updates are saved permanently across server restarts.
